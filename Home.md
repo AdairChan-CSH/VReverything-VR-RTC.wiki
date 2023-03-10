@@ -4,7 +4,7 @@ Welcome to the rtc-vr wiki!
 VR everything on your desktop without SteamVR, in addition uses of recordRTC
 
 
-How to use: About lisence, go ask RTC, recordRTC
+How to use: About lisence, go ask WebRTC, recordRTC
 
 
 1. download recordRTC on git
