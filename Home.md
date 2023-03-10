@@ -1,4 +1,4 @@
-Welcome to the VR-RTC wiki!
+Welcome to the VReverything-VR-RTC wiki!
 
 
 VR everything on your desktop without SteamVR, in addition uses of recordRTC
