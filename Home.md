@@ -2,7 +2,11 @@ Welcome to the rtc-vr wiki!
 
 
 VR everything on your desktop without steamvr in addition uses of recordRTC
+
+
 How to use: About lisence, go ask RTC, recordRTC
+
+
 1. download recordRTC on git
 2. put this project files in their simple demo folder
 3. open 'video-mirror-recording4.html' for normal screen, or 'video-mirror-recording2.html' for larger screen
