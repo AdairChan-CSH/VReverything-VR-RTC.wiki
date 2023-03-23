@@ -1,10 +1,10 @@
 Welcome to the VReverything-VR-RTC wiki!
 
 
-VR everything on your desktop without SteamVR, in addition uses of recordRTC
+VR everything on your desktop without SteamVR, in addition uses of WebRTC,recordRTC
 
 
-How to use: About license, go ask WebRTC, recordRTC
+How to use: 
 
 
 1. download recordRTC on git
