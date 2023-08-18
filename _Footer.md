@@ -7,7 +7,7 @@ This program app can do auto (VR depth) immersive for all computer screen videos
 
 2.when you use third party software Facefilter3 combined with our VReverything-VR-RTC, first download new content, choose "winkle or "sample, then choose on the effect tab choose lomo--> vintage or background--> vintage-narrow, they sometimes displayed as "sharp or "remove background
 
-3.(Highest effect)when you use third party software face-filter-studio-2.0 combined with our VReverything-VR-RTC, click Smartcolor--> click next step--> choose Select expression--> choose Eleghant--> choose highest strength--> choose Keep result(Highest effect)
+3.(Highest effect)when you use third party software face-filter-studio-2.0 combined with our VReverything-VR-RTC, click Smartcolor--> click next step--> choose Select expression--> choose Eleghant--> choose highest strength--> choose Keep result(<--Highest effect)
 
 At your nvidia setting, go to desktop color settings, there are 2 set of choices for your headset monitor:
 
