@@ -4,7 +4,8 @@ Welcome to the VReverything-VR-RTC wiki!
 VR mod for all games. Virtual Reality
 
 VR everything on your desktop without SteamVR, in addition uses of WebRTC, recordRTC
-This program app can do auto (VR depth) immersive for all computer screen videos, games,
+This program app can do auto (VR depth) immersive for all computer screen videos, games, (needed direct display headset), low requirements, low overhead
+
 
 
 How to use:
